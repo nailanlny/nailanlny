@@ -2,7 +2,7 @@
 
 <img src="assets/pixel-dragon.gif" alt="pixel dragon flying over dusk clouds" width="640" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=3B7EA1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Naila;Product+Owner;Business+Analyst+%C3%97+Project+Manager;Builds+small+things+for+fun" alt="Hi, I'm Naila" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=3B7EA1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Naila;Builds+small+things+for+fun" alt="Hi, I'm Naila" />
 
 </div>
 
@@ -23,24 +23,21 @@ My work sits between product thinking, system analysis, solution design, and dat
 
 At JDS I own an AI assistant product end to end: deciding what gets built, writing the specs, coordinating Dev, QA, UI/UX, and business teams, and keeping delivery on track sprint by sprint.
 
-## What I Do
+## What I Love
 
-**Core skills**
-- Product ownership: roadmap, backlog prioritization, release planning
-- Project management: sprint planning, timelines, risk & dependency tracking
-- Communication & stakeholder management
-- Requirement gathering & analysis
-- Cross-functional collaboration with Dev, QA, UI/UX, and business teams
-- Problem solving & solution thinking
+Off the clock, I'm open to all genres: anime, western, Asian, everything.
 
-**Technical capabilities**
-- UI/UX & wireframing: Figma, Balsamiq
-- Product & technical documentation: Backlog, PRD, BRD, SRS, FSD, FDD
-- System design & modeling: ERD, flowcharts, UML (use case & sequence), draw.io
-- API design & documentation: RESTful API specifications
-- Agile / Scrum delivery: sprint planning, backlog grooming, sprint review & retro, UAT
-- Product analytics & KPI tracking: dashboards, metrics, data-driven decisions
-- AI-assisted work: Claude Code, prompt design for product features
+- **Watching** films, dramas, and anime
+- **Reading** books and webtoons, and writing now and then
+- **Singing and dancing** (for fun, definitely not for talent)
+- **Taking pictures** and editing videos
+- **Gaming**: Roblox, 2048, Block Blast
+- **Sports** to keep moving
+- And my favorite: **spending time with family & friends** &lt;3
+
+[![MyDramaList](https://img.shields.io/badge/MyDramaList-1675B6?style=for-the-badge&logoColor=white)](https://mydramalist.com/profile/kolgoweng)
+[![Letterboxd](https://img.shields.io/badge/Letterboxd-202830?style=for-the-badge&logo=letterboxd&logoColor=00E054)](https://letterboxd.com/nayela/)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@nayeela)
 
 ## Tech Stack
 
@@ -92,6 +89,6 @@ At JDS I own an AI assistant product end to end: deciding what gets built, writi
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2500&pause=1500&color=3B7EA1&center=true&vCenter=true&width=420&lines=PRESS+START+TO+COLLABORATE+%E2%96%B6" alt="press start to collaborate" />
+<a href="https://nailanlny.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2500&pause=1500&color=3B7EA1&center=true&vCenter=true&width=420&lines=PRESS+START+TO+COLLABORATE+%E2%96%B6" alt="press start to collaborate" /></a>
 
 </div>
