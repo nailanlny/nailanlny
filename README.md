@@ -1,40 +1,53 @@
-# 👋 Hi, I'm Naila
+<div align="center">
 
-## 👩‍💼 About Me
-I am an **IT Business Analyst** who bridges business objectives and technical execution by translating user needs into structured system solutions.  
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=3B7EA1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Naila;IT+Business+Analyst;Product+%C3%97+System+%C3%97+Data" alt="Hi, I'm Naila" />
 
-My work focuses on product thinking, system analysis, solution design, and data-driven decision making, with hands-on exposure to web technologies, data analysis, and business intelligence.
+</div>
 
----
+## About Me
 
-## 📌 What i do?
+I'm an **IT Business Analyst** who bridges business goals and technical execution: I turn user needs into clear requirements, system designs, and products the team can actually build.
 
-### Jelajah Data Semesta
-Jelajah Data Semesta (JDS) is a technology consulting firm focused on delivering enterprise IT solutions, digital transformation initiatives, and data-driven platforms across multiple industries.
+My work sits between product thinking, system analysis, solution design, and data-driven decisions. I also like getting my hands dirty: I build small internal tools myself to understand the systems I write specs for.
 
-### 👩‍💼 My Role
-#### 🤝 Core Skills
-- Communication & Stakeholder Management
-- Requirement Gathering & Analysis
-- Cross-functional Collaboration with Dev, QA, UI/UX, and Business Teams
-- Problem Solving & Solution Thinking
+## Where I Work
 
-#### ⚙️ Technical Capabilities
-- UI/UX & Wireframing: Figma, Balsamiq  
-- Product & Technical Documentation: Backlog, PRD, BRD, FSD, FDD  
-- System Design & Modeling: ERD, Flowcharts, UML (Use Case & Sequence Diagrams)  
-- API Design & Documentation: RESTful API Specifications  
----
+**Jelajah Data Semesta (JDS)** is a technology consulting firm that delivers enterprise IT solutions, digital transformation initiatives, and data-driven platforms across multiple industries.
 
-## 👩‍💻 My Tech Stacks  
-*(Continuously learning and exploring new technologies to strengthen my technical understanding)*
+At JDS I work on the product side: shaping requirements, writing specs, coordinating Dev, QA, UI/UX, and business teams, and keeping delivery on track sprint by sprint.
 
-### 🌐 Web Development
+## What I Do
+
+**Core skills**
+- Communication & stakeholder management
+- Requirement gathering & analysis
+- Cross-functional collaboration with Dev, QA, UI/UX, and business teams
+- Problem solving & solution thinking
+
+**Technical capabilities**
+- UI/UX & wireframing: Figma, Balsamiq
+- Product & technical documentation: Backlog, PRD, BRD, SRS, FSD, FDD
+- System design & modeling: ERD, flowcharts, UML (use case & sequence), draw.io
+- API design & documentation: RESTful API specifications
+- Agile delivery: sprint planning, backlog grooming, UAT
+
+## Tech Stack
+
+*Always learning and exploring to sharpen my technical understanding.*
+
+**Web development**
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 📊 Data Science & Data Visualization
+**Data science & visualization**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -42,25 +55,32 @@ Jelajah Data Semesta (JDS) is a technology consulting firm focused on delivering
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
-### 📈 Business Intelligence
+**Business intelligence**
+
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
 
----
+**Tools & collaboration**
 
-## 🛠️ Tools & Collaboration
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Balsamiq](https://img.shields.io/badge/Balsamiq-CC0000?style=for-the-badge)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![draw.io](https://img.shields.io/badge/draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-0079BF?style=for-the-badge&logo=trello&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
+## Let's Connect
 
-## 💡 Let’s Connect
-🌐 Personal Website: https://nailanlny.vercel.app  
-
+[![Website](https://img.shields.io/badge/Website-3B7EA1?style=for-the-badge&logo=vercel&logoColor=white)](https://nailanlny.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nailanoelany/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nailanoelany@gmail.com)
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2500&pause=1500&color=3B7EA1&center=true&vCenter=true&width=420&lines=PRESS+START+TO+COLLABORATE+%E2%96%B6" alt="press start to collaborate" />
+
+</div>
