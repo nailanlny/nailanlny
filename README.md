@@ -1,24 +1,33 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=3B7EA1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Naila;IT+Business+Analyst;Product+%C3%97+System+%C3%97+Data" alt="Hi, I'm Naila" />
+<img src="assets/pixel-dragon.gif" alt="pixel dragon flying over dusk clouds" width="640" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=3B7EA1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Naila;Product+Owner;Business+Analyst+%C3%97+Project+Manager;Builds+small+things+for+fun" alt="Hi, I'm Naila" />
 
 </div>
 
 ## About Me
 
-I'm an **IT Business Analyst** who bridges business goals and technical execution: I turn user needs into clear requirements, system designs, and products the team can actually build.
+I'm a **Product Owner** (previously IT Business Analyst). The new role added to my plate rather than replacing it, so these days I wear a few hats:
 
-My work sits between product thinking, system analysis, solution design, and data-driven decisions. I also like getting my hands dirty: I build small internal tools myself to understand the systems I write specs for.
+- **Product Owner**: product vision, roadmap, backlog priorities, and release decisions
+- **Business Analyst**: turning user needs into clear requirements, specs, and system designs
+- **Project Manager**: sprint planning, team coordination, timelines, and delivery
+- **Occasional builder**: I like making small, low-key tools myself, mostly to understand the systems I write specs for
+
+My work sits between product thinking, system analysis, solution design, and data-driven decisions.
 
 ## Where I Work
 
 **Jelajah Data Semesta (JDS)** is a technology consulting firm that delivers enterprise IT solutions, digital transformation initiatives, and data-driven platforms across multiple industries.
 
-At JDS I work on the product side: shaping requirements, writing specs, coordinating Dev, QA, UI/UX, and business teams, and keeping delivery on track sprint by sprint.
+At JDS I own an AI assistant product end to end: deciding what gets built, writing the specs, coordinating Dev, QA, UI/UX, and business teams, and keeping delivery on track sprint by sprint.
 
 ## What I Do
 
 **Core skills**
+- Product ownership: roadmap, backlog prioritization, release planning
+- Project management: sprint planning, timelines, risk & dependency tracking
 - Communication & stakeholder management
 - Requirement gathering & analysis
 - Cross-functional collaboration with Dev, QA, UI/UX, and business teams
@@ -29,7 +38,9 @@ At JDS I work on the product side: shaping requirements, writing specs, coordina
 - Product & technical documentation: Backlog, PRD, BRD, SRS, FSD, FDD
 - System design & modeling: ERD, flowcharts, UML (use case & sequence), draw.io
 - API design & documentation: RESTful API specifications
-- Agile delivery: sprint planning, backlog grooming, UAT
+- Agile / Scrum delivery: sprint planning, backlog grooming, sprint review & retro, UAT
+- Product analytics & KPI tracking: dashboards, metrics, data-driven decisions
+- AI-assisted work: Claude Code, prompt design for product features
 
 ## Tech Stack
 
