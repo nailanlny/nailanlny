@@ -2,7 +2,7 @@
 
 <img src="assets/pixel-dragon.gif" alt="pixel dragon flying over dusk clouds" width="640" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=3B7EA1&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Naila;Product%2C+Data%2C+AI%2FML+%26+Backend+Enjoyer" alt="Hi, I'm Naila" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=3B7EA1&center=true&vCenter=true&width=420&lines=Hi%2C+I'm+Naila" alt="Hi, I'm Naila" />
 
 </div>
 
