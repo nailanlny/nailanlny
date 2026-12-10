@@ -2,30 +2,17 @@
 
 <img src="assets/pixel-dragon.gif" alt="pixel dragon flying over dusk clouds" width="640" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=3B7EA1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Naila;Builds+small+things+for+fun" alt="Hi, I'm Naila" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=3B7EA1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Naila;Product%2C+AI%2FML+%26+Backend+Enjoyer" alt="Hi, I'm Naila" />
 
 </div>
 
-## About Me
+### Product, AI/ML & Backend Enjoyer 👋
 
-I'm a **Product Owner** (previously IT Business Analyst). The new role added to my plate rather than replacing it, so these days I wear a few hats:
-
-- **Product Owner**: product vision, roadmap, backlog priorities, and release decisions
-- **Business Analyst**: turning user needs into clear requirements, specs, and system designs
-- **Project Manager**: sprint planning, team coordination, timelines, and delivery
-- **Occasional builder**: I like making small, low-key tools myself, mostly to understand the systems I write specs for
-
-My work sits between product thinking, system analysis, solution design, and data-driven decisions.
-
-## Where I Work
-
-**Jelajah Data Semesta (JDS)** is a technology consulting firm that delivers enterprise IT solutions, digital transformation initiatives, and data-driven platforms across multiple industries.
-
-At JDS I own an AI assistant product end to end: deciding what gets built, writing the specs, coordinating Dev, QA, UI/UX, and business teams, and keeping delivery on track sprint by sprint.
+The professional bits live on my [website](https://nailanlny.vercel.app). This corner is for the fun stuff.
 
 ## What I Love
 
-Off the clock, I'm open to all genres: anime, western, Asian, everything.
+Off the clock, I'm into every genre: anime, western, asian, you name it.
 
 - **Watching** films, dramas, and anime
 - **Reading** books and webtoons, and writing now and then
@@ -38,6 +25,14 @@ Off the clock, I'm open to all genres: anime, western, Asian, everything.
 [![MyDramaList](https://img.shields.io/badge/MyDramaList-1675B6?style=for-the-badge&logoColor=white)](https://mydramalist.com/profile/kolgoweng)
 [![Letterboxd](https://img.shields.io/badge/Letterboxd-202830?style=for-the-badge&logo=letterboxd&logoColor=00E054)](https://letterboxd.com/nayela/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@nayeela)
+[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/270wiqipcxrd07wxnuq2g5st6?si=3514e34c4e924b8d)
+
+## Let's Connect
+
+[![Website](https://img.shields.io/badge/Website-3B7EA1?style=for-the-badge&logo=vercel&logoColor=white)](https://nailanlny.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nailanoelany/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nailanoelany@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/neyoxw)
 
 ## Tech Stack
 
@@ -81,14 +76,8 @@ Off the clock, I'm open to all genres: anime, western, Asian, everything.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-## Let's Connect
-
-[![Website](https://img.shields.io/badge/Website-3B7EA1?style=for-the-badge&logo=vercel&logoColor=white)](https://nailanlny.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nailanoelany/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nailanoelany@gmail.com)
-
 <div align="center">
 
-<a href="https://nailanlny.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2500&pause=1500&color=3B7EA1&center=true&vCenter=true&width=420&lines=PRESS+START+TO+COLLABORATE+%E2%96%B6" alt="press start to collaborate" /></a>
+<a href="https://nailanlny.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2500&pause=1500&color=EAB308&center=true&vCenter=true&width=420&lines=PRESS+START+TO+COLLABORATE+%E2%96%B6" alt="press start to collaborate" /></a>
 
 </div>
