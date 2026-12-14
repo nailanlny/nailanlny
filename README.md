@@ -25,6 +25,7 @@ Off the clock, I'm into every genre: anime, western, asian, you name it.
 [![MyDramaList](https://img.shields.io/badge/MyDramaList-1675B6?style=for-the-badge&logoColor=white)](https://mydramalist.com/profile/kolgoweng)
 [![Letterboxd](https://img.shields.io/badge/Letterboxd-202830?style=for-the-badge&logo=letterboxd&logoColor=00E054)](https://letterboxd.com/nayela/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@nayeela)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ifyons)
 [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/270wiqipcxrd07wxnuq2g5st6?si=3514e34c4e924b8d)
 
 ## Let's Connect
