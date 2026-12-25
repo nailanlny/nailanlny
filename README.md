@@ -6,9 +6,9 @@
 
 ### Product, Data, AI/ML & Backend Enjoyer 👋
 
-hi, i'm naila
+Hi, i'm Naila!
 
-by the way, the professional bits live on my [website](https://nailanlny.vercel.app). This corner is for the fun stuff.
+By the way, the professional bits live on my [website](https://nailanlny.vercel.app). This corner is for the fun stuff.
 
 ## What I Love
 
